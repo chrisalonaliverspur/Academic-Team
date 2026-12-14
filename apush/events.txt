@@ -1,0 +1,183 @@
+1492|Columbus reaches Caribbean|Contact|Initiated sustained transatlantic exchange and European colonization.
+1494|Treaty of Tordesillas|Treaties|Divided Spanish and Portuguese claims outside Europe.
+1519|Cortés enters Tenochtitlan|Contact|Spanish conquest relied on Indigenous allies and disease.
+1521|Fall of Tenochtitlan|Contact|Ended the Aztec imperial capital's resistance to Cortés.
+1565|St. Augustine founded|Colonies|Spanish settlement in Florida.
+1587|Roanoke colony established|Colonies|English settlement later found abandoned.
+1607|Jamestown founded|Colonies|First permanent English settlement in present-day United States.
+1619|Virginia House of Burgesses first meets|Colonies|Early representative assembly in English America.
+1620|Mayflower Compact|Documents|Pilgrims agreed to establish a civil political body.
+1630|Massachusetts Bay migration|Colonies|Puritans sought a model religious community.
+1636|Rhode Island settlement at Providence|Colonies|Roger Williams advocated religious liberty.
+1637|Pequot War ends|Wars|English colonists and allies defeated the Pequot.
+1649|Maryland Toleration Act|Legislation|Protected worship for most Christians, not universal religious freedom.
+1651|First Navigation Act|Legislation|Restricted colonial commerce under mercantilism.
+1675|King Philip’s War begins|Wars|Conflict between New England settlers and Indigenous peoples led by Metacom.
+1676|Bacon’s Rebellion|Rebellions|Virginia uprising exposed frontier and class tensions.
+1680|Pueblo Revolt|Rebellions|Popé led resistance that expelled Spanish authorities from New Mexico for twelve years.
+1681|Pennsylvania charter|Colonies|William Penn established a Quaker colony.
+1692|Salem witch trials|Colonies|Massachusetts prosecutions reflected social and religious tensions.
+1732|Georgia charter|Colonies|James Oglethorpe helped establish the last of the thirteen colonies.
+1739|Stono Rebellion|Rebellions|Major uprising of enslaved people in South Carolina.
+1754|Albany Plan of Union|Documents|Benjamin Franklin proposed intercolonial cooperation.
+1763|Treaty of Paris ends Seven Years’ War|Treaties|Britain gained Canada and extensive North American territory.
+1764|Sugar Act|Legislation|Raised revenue through revised duties and enforcement.
+1765|Stamp Act|Legislation|Direct tax on printed materials provoked colonial protest.
+1766|Declaratory Act|Legislation|Parliament asserted authority over colonies in all cases.
+1767|Townshend Acts|Legislation|Import duties triggered boycotts.
+1770|Boston Massacre|Revolution|Confrontation intensified anti-British sentiment.
+1773|Boston Tea Party|Revolution|Protest against Tea Act and parliamentary taxation.
+1774|First Continental Congress|Revolution|Coordinated colonial response to Coercive Acts.
+1775|Lexington and Concord|Battles|Opening armed clashes of American Revolution.
+1776|Declaration of Independence|Documents|Asserted natural rights and independence from Britain.
+1777|Battle of Saratoga|Battles|American victory helped secure French alliance.
+1778|Treaty of Alliance with France|Treaties|Formal French military alliance with United States.
+1781|Articles of Confederation ratified|Documents|Established a weak central government.
+1783|Treaty of Paris ends American Revolution|Treaties|Britain recognized American independence.
+1785|Land Ordinance|Legislation|Established survey and sale of western lands.
+1786|Shays’ Rebellion begins|Rebellions|Debt protests highlighted weaknesses of Confederation.
+1787|Constitutional Convention|Documents|Drafted a new federal constitution.
+1788|Constitution reaches ratification threshold|Documents|New Hampshire became ninth ratifying state.
+1789|Judiciary Act|Legislation|Established federal court structure.
+1791|Bill of Rights ratified|Documents|First ten amendments protected liberties and reserved powers.
+1793|Neutrality Proclamation|Doctrines|Washington sought neutrality in European conflict.
+1794|Whiskey Rebellion|Rebellions|Federal response demonstrated new government's enforcement power.
+1795|Pinckney’s Treaty|Treaties|Secured Mississippi navigation and access to New Orleans.
+1796|Washington’s Farewell Address|Documents|Warned against factionalism and permanent foreign alliances.
+1798|Alien and Sedition Acts|Legislation|Restricted immigration and political criticism amid tensions with France.
+1800|Election of 1800|Elections|Peaceful transfer from Federalists to Democratic-Republicans.
+1803|Louisiana Purchase|Territory|Doubled claimed US territory through purchase from France.
+1804|Lewis and Clark expedition begins|Territory|Explored western lands and routes to Pacific.
+1807|Embargo Act|Legislation|Restricted overseas trade to pressure Britain and France.
+1812|War of 1812 begins|Wars|Conflict over maritime rights, impressment and frontier tensions.
+1814|Treaty of Ghent|Treaties|Ended War of 1812 without major territorial changes.
+1815|Battle of New Orleans|Battles|Andrew Jackson victory after treaty signed but before news arrived.
+1816|Second Bank of United States chartered|Economy|Supported national currency and credit.
+1819|Adams–Onís Treaty signed|Treaties|Spain ceded Florida under agreement effective in 1821.
+1820|Missouri Compromise|Legislation|Admitted Missouri slave and Maine free; restricted slavery north of 36°30′ in remaining purchase territory.
+1823|Monroe Doctrine|Doctrines|Opposed further European colonization and intervention in Americas.
+1825|Erie Canal opens|Economy|Linked Great Lakes commerce to Atlantic via New York.
+1828|Tariff of Abominations|Legislation|Protective tariff intensified sectional conflict.
+1830|Indian Removal Act|Legislation|Authorized removal treaties leading to forced displacement.
+1831|Nat Turner rebellion|Rebellions|Virginia uprising led to harsher restrictions on enslaved people.
+1832|Nullification Crisis begins|Politics|South Carolina challenged federal tariffs.
+1833|American Anti-Slavery Society founded|Reform|Promoted immediate abolition.
+1836|Texas independence declared|Territory|Republic of Texas separated from Mexico.
+1837|Panic of 1837|Economy|Financial crisis and prolonged depression.
+1838|Cherokee Trail of Tears begins|Territory|Forced removal to Indian Territory.
+1845|Texas annexation|Territory|US admitted Texas, heightening tensions with Mexico.
+1846|Mexican-American War begins|Wars|Conflict over Texas boundary and expansion.
+1848|Treaty of Guadalupe Hidalgo|Treaties|Ended Mexican-American War and ceded vast western territory.
+1849|California Gold Rush peaks|Economy|Rapid migration accelerated California statehood.
+1850|Compromise of 1850|Legislation|California free state; stronger Fugitive Slave Act and other measures.
+1852|Uncle Tom’s Cabin published|Documents|Harriet Beecher Stowe intensified antislavery sentiment.
+1853|Gadsden Purchase signed|Territory|Acquired land for potential southern railroad route.
+1854|Kansas–Nebraska Act|Legislation|Popular sovereignty overturned Missouri Compromise restriction.
+1856|Caning of Charles Sumner|Politics|Illustrated violent sectional polarization.
+1858|Lincoln–Douglas debates|Elections|Debated slavery expansion during Illinois Senate race.
+1859|John Brown’s raid on Harpers Ferry|Rebellions|Failed attempt to spark uprising against slavery.
+1860|Lincoln elected president|Elections|Republican victory precipitated southern secession.
+1861|Civil War begins|Wars|Confederate attack on Fort Sumter opened war.
+1862|Homestead Act|Legislation|Offered public land to qualifying settlers.
+1863|Emancipation Proclamation takes effect|Documents|Declared enslaved people free in designated rebellious areas.
+1864|Sherman’s March to the Sea|Wars|Union campaign targeted Confederate war resources.
+1865|Appomattox surrender|Wars|Lee surrendered Army of Northern Virginia to Grant.
+1866|Civil Rights Act of 1866|Legislation|Established citizenship and equal civil rights protections.
+1867|Reconstruction Acts|Legislation|Divided former Confederate states into military districts and set readmission conditions.
+1868|Johnson impeachment|Politics|House impeached president; Senate acquitted him.
+1869|Transcontinental railroad completed|Economy|Connected rail networks at Promontory Summit.
+1870|Enforcement Act of 1870|Legislation|Protected voting rights against interference.
+1873|Panic of 1873|Economy|Railroad speculation and financial failures triggered depression.
+1876|Battle of Little Bighorn|Battles|Lakota, Northern Cheyenne and allies defeated Custer’s force.
+1877|Compromise of 1877|Politics|Disputed election resolved; federal troops withdrawn from remaining occupied southern statehouses.
+1882|Chinese Exclusion Act|Legislation|Restricted immigration of Chinese laborers.
+1883|Pendleton Act|Legislation|Established merit-based federal civil service reforms.
+1886|Haymarket affair|Labor|Chicago labor protest and bombing intensified anti-union sentiment.
+1887|Dawes Act|Legislation|Allotted tribal lands to individuals, undermining communal ownership.
+1890|Sherman Antitrust Act|Legislation|Prohibited restraints of trade and monopolization.
+1892|Homestead strike|Labor|Steelworkers confronted management and private guards.
+1894|Pullman strike|Labor|Railway boycott ended through federal intervention.
+1896|Election of 1896|Elections|McKinley defeated Bryan amid gold versus silver debate.
+1898|Spanish-American War|Wars|US gained Puerto Rico, Guam and Philippines under peace treaty.
+1899|Open Door notes|Doctrines|Advocated equal commercial access to China.
+1901|Platt Amendment|Legislation|Restricted Cuban sovereignty and authorized US intervention.
+1903|Panama Canal treaty|Treaties|Secured US canal zone rights from Panama.
+1904|Roosevelt Corollary|Doctrines|Asserted US intervention role in Western Hemisphere.
+1906|Pure Food and Drug Act|Legislation|Regulated adulterated and misbranded food and drugs.
+1908|Model T introduced|Economy|Ford expanded affordable automobile production.
+1911|Triangle Shirtwaist fire|Labor|Disaster spurred workplace safety reform.
+1912|Election of 1912|Elections|Wilson defeated Taft, Roosevelt and Debs.
+1913|Federal Reserve Act|Legislation|Created central banking system.
+1914|Clayton Antitrust Act|Legislation|Strengthened antitrust law and labor protections.
+1916|Keating–Owen Act|Legislation|Restricted interstate commerce in child-labor goods; later struck down.
+1917|US enters World War I|Wars|German submarine warfare and Zimmermann telegram contributed.
+1918|Fourteen Points|Documents|Wilson proposed principles for postwar peace.
+1919|Treaty of Versailles signed|Treaties|US Senate later refused ratification.
+1920|First commercial radio election broadcast|Culture|KDKA broadcast presidential election returns.
+1921|Emergency Quota Act|Legislation|Restricted immigration by national origin quotas.
+1924|Johnson–Reed Act|Legislation|Tightened national origins quotas and excluded many Asian immigrants.
+1925|Scopes trial|Culture|Conflict over teaching evolution in Tennessee.
+1927|Lindbergh transatlantic flight|Culture|Solo nonstop flight from New York to Paris.
+1929|Stock market crash|Economy|Financial collapse became symbol of Great Depression.
+1930|Smoot–Hawley Tariff|Legislation|Raised tariffs and contributed to trade contraction.
+1932|Bonus Army protest|Reform|Veterans demanded early bonus payment.
+1933|First New Deal begins|Economy|Roosevelt launched emergency relief and banking reforms.
+1934|Securities Exchange Act|Legislation|Created SEC to regulate securities markets.
+1935|Social Security Act|Legislation|Established old-age insurance and other social welfare programs.
+1937|Court-packing proposal|Politics|FDR proposed expanding Supreme Court; plan failed.
+1939|World War II begins in Europe|Wars|Germany invaded Poland; US initially remained neutral.
+1940|Selective Training and Service Act|Legislation|Established first peacetime US draft.
+1941|US enters World War II|Wars|Pearl Harbor attack led to declaration of war.
+1942|Executive Order 9066|Documents|Enabled forced removal and incarceration of Japanese Americans.
+1944|GI Bill|Legislation|Provided education and other benefits to veterans.
+1945|United Nations founded|Treaties|International organization created after World War II.
+1946|Employment Act|Legislation|Committed federal government to promoting employment and economic stability.
+1947|Truman Doctrine|Doctrines|Promised aid to resist communist pressure, initially Greece and Turkey.
+1948|Marshall Plan enacted|Economy|Funded European economic recovery.
+1949|NATO founded|Treaties|Established collective defense alliance.
+1950|Korean War begins|Wars|North Korea invaded South Korea; US joined UN response.
+1951|Twenty-second Amendment ratified|Politics|Limited presidential election to two terms, with succession exception.
+1953|Korean armistice|Treaties|Ended active fighting without peace treaty.
+1954|Brown v. Board of Education|Courts|Held public school segregation unconstitutional.
+1955|Montgomery bus boycott begins|Reform|Rosa Parks arrest sparked organized protest.
+1956|Interstate Highway Act|Legislation|Funded national interstate highway system.
+1957|Little Rock integration crisis|Reform|Eisenhower sent federal troops to enforce school integration.
+1958|NASA established|Culture|Federal civilian space agency created.
+1960|Greensboro sit-ins|Reform|Student protests challenged segregated lunch counters.
+1961|Bay of Pigs invasion|Wars|Failed US-backed invasion of Cuba.
+1962|Cuban Missile Crisis|Wars|US and USSR confronted over Soviet missiles in Cuba.
+1963|March on Washington|Reform|Mass civil rights demonstration featured King’s I Have a Dream speech.
+1964|Civil Rights Act of 1964|Legislation|Prohibited discrimination in public accommodations and employment among other provisions.
+1965|Voting Rights Act|Legislation|Targeted racial barriers to voting.
+1966|National Organization for Women founded|Reform|Advocated women's equality.
+1967|Loving v. Virginia|Courts|Invalidated bans on interracial marriage.
+1968|Fair Housing Act|Legislation|Prohibited specified housing discrimination.
+1969|Apollo 11 moon landing|Culture|First crewed lunar landing.
+1970|Environmental Protection Agency created|Reform|Consolidated federal environmental regulation.
+1971|Pentagon Papers published|Documents|Revealed internal history of US involvement in Vietnam.
+1972|Watergate break-in|Politics|Triggered investigation leading to Nixon resignation.
+1973|War Powers Resolution|Legislation|Established reporting and time limits for presidential military deployments.
+1974|Nixon resigns|Politics|Resigned amid Watergate scandal.
+1975|Fall of Saigon|Wars|Ended Vietnam War with communist victory.
+1978|Camp David Accords|Treaties|Carter mediated framework for Egyptian-Israeli peace.
+1979|Iran hostage crisis begins|Wars|US embassy personnel held hostage in Tehran.
+1980|Election of Ronald Reagan|Elections|Conservative electoral shift.
+1981|Economic Recovery Tax Act|Legislation|Reduced federal income tax rates.
+1983|Strategic Defense Initiative announced|Doctrines|Reagan proposed missile defense research.
+1986|Iran-Contra affair becomes public|Politics|Secret arms sales and diversion of funds to Contra rebels.
+1987|INF Treaty signed|Treaties|US and USSR agreed to eliminate intermediate-range ground-launched missiles.
+1989|Berlin Wall falls|Wars|Symbolized collapse of communist rule in Eastern Europe.
+1990|Americans with Disabilities Act|Legislation|Prohibited disability discrimination in covered settings.
+1991|Soviet Union dissolves|Wars|Marked end of Cold War era.
+1993|NAFTA signed into US law|Legislation|Established regional free trade agreement effective 1994.
+1996|Personal Responsibility and Work Opportunity Act|Legislation|Replaced AFDC with TANF.
+1998|Clinton impeached|Politics|House impeached president; Senate acquitted in 1999.
+2000|Bush v. Gore|Courts|Stopped Florida recount in disputed presidential election.
+2001|September 11 attacks|Wars|Prompted major changes in US security and foreign policy.
+2002|Department of Homeland Security Act|Legislation|Created Department of Homeland Security.
+2003|Iraq War begins|Wars|US-led invasion overthrew Saddam Hussein government.
+2008|Emergency Economic Stabilization Act|Economy|Authorized TARP during financial crisis.
+2010|Affordable Care Act|Legislation|Expanded health coverage and regulated insurance markets.
+2015|Obergefell v. Hodges|Courts|Recognized constitutional right to same-sex marriage.
+2020|CARES Act|Legislation|Provided emergency economic relief during COVID-19 pandemic.
+2022|Dobbs v. Jackson Women’s Health Organization|Courts|Overruled Roe and Casey on federal constitutional abortion rights.

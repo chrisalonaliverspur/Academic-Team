@@ -1,0 +1,82 @@
+Courts|Marbury v. Madison (1803)|Judicial review|Established authority to invalidate unconstitutional federal laws.
+Courts|McCulloch v. Maryland (1819)|Implied powers; federal supremacy|Upheld national bank and barred state taxation of it.
+Courts|Gibbons v. Ogden (1824)|Federal interstate commerce power|Invalidated conflicting state steamboat monopoly.
+Courts|Worcester v. Georgia (1832)|State laws cannot govern Cherokee territory in this context|Recognized federal authority over relations with tribes.
+Courts|Dred Scott v. Sandford (1857)|Denied Black citizenship; rejected congressional slavery restriction|Overturned by constitutional amendments after Civil War.
+Courts|Plessy v. Ferguson (1896)|Separate but equal|Upheld state-mandated railway segregation.
+Courts|Schenck v. United States (1919)|Clear and present danger test|Upheld wartime speech conviction; later doctrine changed.
+Courts|Korematsu v. United States (1944)|Upheld wartime exclusion order|Decision later repudiated.
+Courts|Mapp v. Ohio (1961)|Exclusionary rule applies to states|Illegally obtained evidence generally excluded.
+Courts|Gideon v. Wainwright (1963)|Right to appointed counsel in felony cases|Applied Sixth Amendment protection to states.
+Courts|Miranda v. Arizona (1966)|Custodial interrogation warnings|Protects against compelled self-incrimination.
+Courts|Tinker v. Des Moines (1969)|Student speech rights|Schools need sufficient justification to restrict protected expression.
+Courts|Roe v. Wade (1973)|Recognized constitutional abortion right|Overruled by Dobbs in 2022.
+Courts|United States v. Nixon (1974)|Qualified executive privilege|Required production of tapes for criminal proceedings.
+Courts|New Jersey v. T.L.O. (1985)|Reasonable suspicion for school searches|Applied Fourth Amendment with school-specific standard.
+People|Roger Williams|Founded Providence|Advocated separation of church and state.
+People|Anne Hutchinson|Antinomian controversy|Challenged Massachusetts religious authorities.
+People|Jonathan Edwards|First Great Awakening|Known for Sinners in the Hands of an Angry God.
+People|George Whitefield|First Great Awakening itinerant preacher|Helped spread evangelical revival.
+People|Thomas Paine|Common Sense|Argued for independence in 1776.
+People|Alexander Hamilton|Federalist financial program|Supported national bank, assumption of debts and manufacturing.
+People|Henry Clay|American System|Supported protective tariffs, national bank and internal improvements.
+People|John C. Calhoun|Nullification and states’ rights|Defended slavery and sectional interests.
+People|William Lloyd Garrison|The Liberator|Advocated immediate abolition.
+People|Frederick Douglass|The North Star|Escaped slavery and became abolitionist writer and speaker.
+People|Harriet Tubman|Underground Railroad|Helped enslaved people escape and served Union during war.
+People|Dorothea Dix|Mental health reform|Advocated improved institutional care.
+People|Horace Mann|Common school movement|Promoted public education.
+People|Elizabeth Cady Stanton|Declaration of Sentiments|Key organizer of Seneca Falls convention.
+People|Susan B. Anthony|Women’s suffrage|Organized for voting rights.
+People|Booker T. Washington|Atlanta Compromise|Emphasized vocational education and economic advancement.
+People|W. E. B. Du Bois|Niagara Movement and NAACP|Advocated immediate civil and political equality.
+People|Ida B. Wells|Anti-lynching activism|Documented racial violence and challenged its justifications.
+People|Jane Addams|Hull House|Settlement house reform in Chicago.
+People|Upton Sinclair|The Jungle|Exposed meatpacking conditions and labor exploitation.
+People|Ida Tarbell|History of Standard Oil|Muckraking investigation of monopoly practices.
+People|Jacob Riis|How the Other Half Lives|Documented urban tenement conditions.
+People|Samuel Gompers|American Federation of Labor|Emphasized skilled workers and collective bargaining.
+People|Eugene V. Debs|American Railway Union and Socialist Party|Led labor organizing and ran for president.
+People|Marcus Garvey|Universal Negro Improvement Association|Promoted Black nationalism and economic independence.
+People|A. Philip Randolph|Brotherhood of Sleeping Car Porters|Pressure helped secure defense industry nondiscrimination order.
+People|Cesar Chavez|United Farm Workers|Organized farmworkers through strikes and boycotts.
+People|Betty Friedan|The Feminine Mystique|Helped catalyze second-wave feminism.
+People|Rachel Carson|Silent Spring|Raised concern about pesticide effects.
+People|Phyllis Schlafly|STOP ERA|Organized opposition to Equal Rights Amendment.
+People|Thurgood Marshall|NAACP lawyer and first Black Supreme Court justice|Argued Brown v. Board of Education.
+People|Malcolm X|Black nationalism and human rights activism|Later broke with Nation of Islam.
+People|Stokely Carmichael|Black Power slogan|SNCC leader later known as Kwame Ture.
+People|John Muir|Sierra Club|Advocated wilderness preservation.
+People|Gifford Pinchot|Conservation through managed use|First chief of US Forest Service.
+New Deal|CCC|Civilian Conservation Corps|Conservation jobs for young men.
+New Deal|WPA|Works Progress Administration|Public works and arts employment.
+New Deal|TVA|Tennessee Valley Authority|Regional electrification and development.
+New Deal|AAA|Agricultural Adjustment Administration|Reduced production to raise farm prices.
+New Deal|FDIC|Federal Deposit Insurance Corporation|Insures qualifying bank deposits.
+New Deal|SEC|Securities and Exchange Commission|Regulates securities markets.
+New Deal|NRA|National Recovery Administration|Industrial codes under NIRA; invalidated in 1935.
+New Deal|PWA|Public Works Administration|Funded large construction projects.
+New Deal|FERA|Federal Emergency Relief Administration|Provided relief funds to states.
+New Deal|HOLC|Home Owners’ Loan Corporation|Refinanced distressed home mortgages.
+Concepts|Mercantilism|Colonial trade serves imperial economic interests|Navigation Acts exemplified this approach.
+Concepts|Salutary neglect|Loose enforcement of colonial trade regulations|Helped colonies develop autonomy.
+Concepts|Republican motherhood|Women educate virtuous republican citizens|Expanded rationale for female education without political equality.
+Concepts|Manifest Destiny|Belief in US continental expansion|Used to justify territorial expansion and dispossession.
+Concepts|Popular sovereignty|Settlers decide slavery question|Applied in Kansas–Nebraska Act.
+Concepts|Sharecropping|Tenant pays landowner with crop share|Often perpetuated debt and dependence.
+Concepts|Vertical integration|Control successive production stages|Associated with Carnegie steel.
+Concepts|Horizontal integration|Consolidate competing firms|Associated with Rockefeller oil.
+Concepts|Social Darwinism|Applied competitive evolutionary ideas to society|Used to justify inequality and laissez-faire policies.
+Concepts|Gospel of Wealth|Wealthy should use fortunes for public benefit|Associated with Andrew Carnegie.
+Concepts|Containment|Prevent expansion of Soviet influence|Associated with George Kennan.
+Concepts|Détente|Relaxation of Cold War tensions|Associated with Nixon and arms control.
+Concepts|Domino theory|Communist victory might spread to neighboring countries|Used to justify involvement in Southeast Asia.
+Concepts|Supply-side economics|Tax reductions intended to encourage production and investment|Associated with Reagan economic policy.
+Concepts|Great Migration|Black migration from South to other US regions|Driven by jobs and escape from Jim Crow.
+Concepts|Redlining|Discriminatory denial of credit by neighborhood|Contributed to racial wealth and housing disparities.
+Concepts|Southern strategy|Republican appeals to southern white voters|Part of late twentieth-century partisan realignment.
+Quotes|Give me liberty, or give me death!|Patrick Henry|Attributed to his 1775 Virginia speech.
+Quotes|Speak softly and carry a big stick|Theodore Roosevelt|Associated with assertive diplomacy.
+Quotes|The only thing we have to fear is fear itself|Franklin D. Roosevelt|First inaugural address, 1933.
+Quotes|Ask not what your country can do for you|John F. Kennedy|Inaugural address, 1961.
+Quotes|Mr. Gorbachev, tear down this wall!|Ronald Reagan|Berlin speech, 1987.
